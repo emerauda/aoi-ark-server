@@ -1,0 +1,17 @@
+{
+	"UIItems": [
+		{
+			"Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Url_v1.DU_Panel_Url_v1_C",
+			"Props":
+			{
+				"Fill": 1
+			},
+			"UIConfigRequest":
+			{
+				"Url": "https://raw.githubusercontent.com/emerauda/aoi-ark-server/main/nucleus-cca/server-info.json",
+				"KeepCacheForXMinutes": 10,
+				"UUID": "MyCoolNewServerInfoPage"
+			}
+		}
+	]
+}

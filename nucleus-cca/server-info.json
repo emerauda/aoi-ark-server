@@ -1,0 +1,213 @@
+{
+	"WebPanels": [
+		{
+			"Title": "Aoi Ark Server",
+			"Content": [
+				{
+					"Type": "Header",
+					"Text": "ようこそ Aoi Ark Server へ！"
+				},
+				{
+					"Type": "Text",
+					"Text": "ここは身内フレンド達とのんびり恐竜ライフを楽しむためのサーバーです！公式より圧倒的に快適な設定で、ストレスフリーなARKを体験しよう！PvEだから味方同士で安全、初心者も大歓迎！"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ 接続情報 ━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "タイトル：ARK: Survival Ascended"
+				},
+				{
+					"Type": "Text",
+					"Text": "サーバー名：Aoi Ark Server / Aoi Ark Server 2 / Aoi Ark Server 3"
+				},
+				{
+					"Type": "Text",
+					"Text": "マップ：Astraeos / Bob's Missions / The Island"
+				},
+				{
+					"Type": "Text",
+					"Text": "パスワード：Aoi0124"
+				},
+				{
+					"Type": "Text",
+					"Text": "最大人数：10人｜モード：PvE（味方同士で安全！）"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ 経験値・採取 ━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "経験値：3倍 → レベルがサクサク上がる！"
+				},
+				{
+					"Type": "Text",
+					"Text": "採取量：3倍 → 素材集めがとっても楽！"
+				},
+				{
+					"Type": "Text",
+					"Text": "資源復活速度：2倍速 → 木や岩がすぐ戻る！"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ テイム（手懐け）━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "テイム速度：6倍 → 恐竜があっという間に仲間に！"
+				},
+				{
+					"Type": "Text",
+					"Text": "PvEフライヤー運搬：ON → 飛行生物で恐竜を掴んで運べる！"
+				},
+				{
+					"Type": "Text",
+					"Text": "飛行生物の水中侵入：ON → 空から海へダイブ可能！"
+				},
+				{
+					"Type": "Text",
+					"Text": "個人テイム上限：9999体（実質無制限！好きなだけ集めよう）"
+				},
+				{
+					"Type": "Text",
+					"Text": "サーバーテイム上限：15000体"
+				},
+				{
+					"Type": "Text",
+					"Text": "【参考】T-Rex Lv150 のテイム時間"
+				},
+				{
+					"Type": "Text",
+					"Text": "　公式サーバー：約1時間半〜2時間 → 当サーバー：約15〜20分！"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ ブリーディング（繁殖）━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "孵化速度：15倍｜赤ちゃん成長：20倍"
+				},
+				{
+					"Type": "Text",
+					"Text": "刷り込み間隔：10分の1に短縮｜交配待ち時間：10分の1に短縮"
+				},
+				{
+					"Type": "Text",
+					"Text": "刷り込み効果：2倍 → 100%刷り込みが狙いやすい！"
+				},
+				{
+					"Type": "Text",
+					"Text": "【参考】T-Rex のブリーディング比較"
+				},
+				{
+					"Type": "Text",
+					"Text": "　卵の孵化：公式 約5時間 → 当サーバー 約20分"
+				},
+				{
+					"Type": "Text",
+					"Text": "　赤ちゃん→成体：公式 約3日半 → 当サーバー 約4時間"
+				},
+				{
+					"Type": "Text",
+					"Text": "　刷り込み100%：公式ではかなり困難 → 当サーバーなら十分達成可能！"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ プレイヤー ━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "空腹：減りにくい（0.5倍）→ ごはん探しに追われない！"
+				},
+				{
+					"Type": "Text",
+					"Text": "喉の渇き：減りにくい（0.5倍）→ 水筒を気にせず冒険！"
+				},
+				{
+					"Type": "Text",
+					"Text": "スタミナ消費：半分（0.5倍）→ どこまでも走れる！"
+				},
+				{
+					"Type": "Text",
+					"Text": "夜の長さ：通常（雰囲気そのまま）"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ 便利設定 ━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "現在地表示：ON → マップで迷子にならない！"
+				},
+				{
+					"Type": "Text",
+					"Text": "三人称視点：ON｜クロスヘア：ON｜ダメージ数値：ON"
+				},
+				{
+					"Type": "Text",
+					"Text": "建造物ピックアップ：設置後30秒以内 → 置き間違えても安心！"
+				},
+				{
+					"Type": "Text",
+					"Text": "無制限リスペック：ON → ステ振り直しいつでも自由！"
+				},
+				{
+					"Type": "Text",
+					"Text": "クライオポッド：冷蔵庫不要・サドル上使用可 → 超便利！"
+				},
+				{
+					"Type": "Text",
+					"Text": "オートセーブ：10分ごと｜アイドルキック：なし（放置OK！）"
+				},
+				{
+					"Type": "Text",
+					"Text": "難易度：5.0（野生最大Lv150 → 強い恐竜に出会える！）"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ サーバースペック ━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "CPU：Intel Core i7-12700｜メモリ：128GB DDR5-4800"
+				},
+				{
+					"Type": "Text",
+					"Text": "ストレージ：SSD 2TB + 4TB / HDD 8TB"
+				},
+				{
+					"Type": "Text",
+					"Text": "回線：ぷらら光 100Mbps｜ルーター：YAMAHA RTX830"
+				},
+				{
+					"Type": "Text",
+					"Text": "→ メモリ128GBでマルチマップも余裕の安定稼働！"
+				},
+				{
+					"Type": "Header",
+					"Text": "━━ 参加方法 ━━"
+				},
+				{
+					"Type": "Text",
+					"Text": "1. ARK: Survival Ascended を起動"
+				},
+				{
+					"Type": "Text",
+					"Text": "2. サーバー検索で「Aoi Ark Server」を検索"
+				},
+				{
+					"Type": "Text",
+					"Text": "3. パスワード「Aoi0124」を入力して接続！"
+				},
+				{
+					"Type": "Text",
+					"Text": "それでは、楽しいARKライフを！みんなで最強の恐竜軍団を作ろう！"
+				}
+			]
+		}
+	]
+}

@@ -1,213 +1,601 @@
 {
-	"WebPanels": [
-		{
-			"Title": "Aoi Ark Server",
-			"Content": [
-				{
-					"Type": "Header",
-					"Text": "ようこそ Aoi Ark Server へ！"
-				},
-				{
-					"Type": "Text",
-					"Text": "ここは身内フレンド達とのんびり恐竜ライフを楽しむためのサーバーです！公式より圧倒的に快適な設定で、ストレスフリーなARKを体験しよう！PvEだから味方同士で安全、初心者も大歓迎！"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ 接続情報 ━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "タイトル：ARK: Survival Ascended"
-				},
-				{
-					"Type": "Text",
-					"Text": "サーバー名：Aoi Ark Server / Aoi Ark Server 2 / Aoi Ark Server 3"
-				},
-				{
-					"Type": "Text",
-					"Text": "マップ：Astraeos / Bob's Missions / The Island"
-				},
-				{
-					"Type": "Text",
-					"Text": "パスワード：Aoi0124"
-				},
-				{
-					"Type": "Text",
-					"Text": "最大人数：10人｜モード：PvE（味方同士で安全！）"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ 経験値・採取 ━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "経験値：3倍 → レベルがサクサク上がる！"
-				},
-				{
-					"Type": "Text",
-					"Text": "採取量：3倍 → 素材集めがとっても楽！"
-				},
-				{
-					"Type": "Text",
-					"Text": "資源復活速度：2倍速 → 木や岩がすぐ戻る！"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ テイム（手懐け）━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "テイム速度：6倍 → 恐竜があっという間に仲間に！"
-				},
-				{
-					"Type": "Text",
-					"Text": "PvEフライヤー運搬：ON → 飛行生物で恐竜を掴んで運べる！"
-				},
-				{
-					"Type": "Text",
-					"Text": "飛行生物の水中侵入：ON → 空から海へダイブ可能！"
-				},
-				{
-					"Type": "Text",
-					"Text": "個人テイム上限：9999体（実質無制限！好きなだけ集めよう）"
-				},
-				{
-					"Type": "Text",
-					"Text": "サーバーテイム上限：15000体"
-				},
-				{
-					"Type": "Text",
-					"Text": "【参考】T-Rex Lv150 のテイム時間"
-				},
-				{
-					"Type": "Text",
-					"Text": "　公式サーバー：約1時間半〜2時間 → 当サーバー：約15〜20分！"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ ブリーディング（繁殖）━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "孵化速度：15倍｜赤ちゃん成長：20倍"
-				},
-				{
-					"Type": "Text",
-					"Text": "刷り込み間隔：10分の1に短縮｜交配待ち時間：10分の1に短縮"
-				},
-				{
-					"Type": "Text",
-					"Text": "刷り込み効果：2倍 → 100%刷り込みが狙いやすい！"
-				},
-				{
-					"Type": "Text",
-					"Text": "【参考】T-Rex のブリーディング比較"
-				},
-				{
-					"Type": "Text",
-					"Text": "　卵の孵化：公式 約5時間 → 当サーバー 約20分"
-				},
-				{
-					"Type": "Text",
-					"Text": "　赤ちゃん→成体：公式 約3日半 → 当サーバー 約4時間"
-				},
-				{
-					"Type": "Text",
-					"Text": "　刷り込み100%：公式ではかなり困難 → 当サーバーなら十分達成可能！"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ プレイヤー ━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "空腹：減りにくい（0.5倍）→ ごはん探しに追われない！"
-				},
-				{
-					"Type": "Text",
-					"Text": "喉の渇き：減りにくい（0.5倍）→ 水筒を気にせず冒険！"
-				},
-				{
-					"Type": "Text",
-					"Text": "スタミナ消費：半分（0.5倍）→ どこまでも走れる！"
-				},
-				{
-					"Type": "Text",
-					"Text": "夜の長さ：通常（雰囲気そのまま）"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ 便利設定 ━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "現在地表示：ON → マップで迷子にならない！"
-				},
-				{
-					"Type": "Text",
-					"Text": "三人称視点：ON｜クロスヘア：ON｜ダメージ数値：ON"
-				},
-				{
-					"Type": "Text",
-					"Text": "建造物ピックアップ：設置後30秒以内 → 置き間違えても安心！"
-				},
-				{
-					"Type": "Text",
-					"Text": "無制限リスペック：ON → ステ振り直しいつでも自由！"
-				},
-				{
-					"Type": "Text",
-					"Text": "クライオポッド：冷蔵庫不要・サドル上使用可 → 超便利！"
-				},
-				{
-					"Type": "Text",
-					"Text": "オートセーブ：10分ごと｜アイドルキック：なし（放置OK！）"
-				},
-				{
-					"Type": "Text",
-					"Text": "難易度：5.0（野生最大Lv150 → 強い恐竜に出会える！）"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ サーバースペック ━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "CPU：Intel Core i7-12700｜メモリ：128GB DDR5-4800"
-				},
-				{
-					"Type": "Text",
-					"Text": "ストレージ：SSD 2TB + 4TB / HDD 8TB"
-				},
-				{
-					"Type": "Text",
-					"Text": "回線：ぷらら光 100Mbps｜ルーター：YAMAHA RTX830"
-				},
-				{
-					"Type": "Text",
-					"Text": "→ メモリ128GBでマルチマップも余裕の安定稼働！"
-				},
-				{
-					"Type": "Header",
-					"Text": "━━ 参加方法 ━━"
-				},
-				{
-					"Type": "Text",
-					"Text": "1. ARK: Survival Ascended を起動"
-				},
-				{
-					"Type": "Text",
-					"Text": "2. サーバー検索で「Aoi Ark Server」を検索"
-				},
-				{
-					"Type": "Text",
-					"Text": "3. パスワード「Aoi0124」を入力して接続！"
-				},
-				{
-					"Type": "Text",
-					"Text": "それでは、楽しいARKライフを！みんなで最強の恐竜軍団を作ろう！"
-				}
-			]
-		}
-	]
+    "RequestUID": "Ark-Nucleus/WebUI",
+    "UUID": "MyCoolNewServerInfoPage",
+
+    "Data": {
+        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Tabbed_v1.DU_Panel_Tabbed_v1_C",
+        "Props": {
+            "UUID": "AoiServerInfoMainTab",
+            "Fill": 1
+        },
+        "UICache": {
+            "SaveFile": "CustomServerPage-AoiServerInfo"
+        },
+        "Tabs": [
+            {
+                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Category_v1.DU_Panel_Category_v1_C",
+                "Props": {
+                    "Title": "ホームページ",
+                    "Note": "サーバーの紹介と接続方法",
+                    "Fill": 1
+                },
+                "UIItems": [
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "ようこそ Aoi Ark Server へ！",
+                            "FontSize": 32,
+                            "Justification": "Center",
+                            "Color": [0, 0.8, 1, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "身内フレンド達とのんびり恐竜ライフを楽しむためのサーバーです！公式より圧倒的に快適な設定で、ストレスフリーなARKを体験しよう！",
+                            "FontSize": 16,
+                            "Justification": "Center",
+                            "Padding": [5, 5, 5, 15]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Misc/DU_Misc_Line_v1.DU_Misc_Line_v1_C",
+                        "Props": {
+                            "Padding": [2, 2, 2, 2]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ 接続情報 ━━",
+                            "FontSize": 22,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Border_v1.DU_Panel_Border_v1_C",
+                        "Props": {
+                            "Padding": [10, 10, 10, 10],
+                            "Color": [0.1, 0.3, 0.5, 0.8]
+                        },
+                        "UIItems": [
+                            {
+                                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_VerticalBox_v1.DU_Panel_VerticalBox_v1_C",
+                                "Props": { "Fill": 1 },
+                                "UIItems": [
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "タイトル：ARK: Survival Ascended",
+                                            "FontSize": 14,
+                                            "Padding": [5, 3, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "サーバー名：Aoi Ark Server / Aoi Ark Server 2 / Aoi Ark Server 3",
+                                            "FontSize": 14,
+                                            "Padding": [5, 3, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "マップ：Astraeos / Bob's Missions / The Island",
+                                            "FontSize": 14,
+                                            "Padding": [5, 3, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "パスワード：Aoi0124",
+                                            "FontSize": 14,
+                                            "Color": [0, 1, 0.5, 1],
+                                            "Padding": [5, 3, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "最大人数：10人｜モード：PvE（味方同士で安全！）",
+                                            "FontSize": 14,
+                                            "Padding": [5, 3, 5, 3]
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Misc/DU_Misc_Line_v1.DU_Misc_Line_v1_C",
+                        "Props": {
+                            "Padding": [2, 10, 2, 10]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ 参加方法 ━━",
+                            "FontSize": 22,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "1. ARK: Survival Ascended を起動",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "2. サーバー検索で「Aoi Ark Server」を検索",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "3. パスワード「Aoi0124」を入力して接続！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "それでは、楽しいARKライフを！みんなで最強の恐竜軍団を作ろう！",
+                            "FontSize": 18,
+                            "Justification": "Center",
+                            "Color": [0, 1, 0.5, 1],
+                            "Padding": [5, 15, 5, 5]
+                        }
+                    }
+                ]
+            },
+            {
+                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Category_v1.DU_Panel_Category_v1_C",
+                "Props": {
+                    "Title": "倍率・設定",
+                    "Note": "経験値・採取・テイム・ブリーディングの詳細",
+                    "Fill": 1
+                },
+                "UIItems": [
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ 経験値・採取 ━━",
+                            "FontSize": 20,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "経験値：3倍 → レベルがサクサク上がる！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "採取量：3倍 → 素材集めがとっても楽！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "資源復活速度：2倍速 → 木や岩がすぐ戻る！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Misc/DU_Misc_Line_v1.DU_Misc_Line_v1_C",
+                        "Props": { "Padding": [2, 10, 2, 10] }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ テイム（手懐け）━━",
+                            "FontSize": 20,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "テイム速度：6倍 → 恐竜があっという間に仲間に！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "PvEフライヤー運搬：ON → 飛行生物で恐竜を掴んで運べる！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "飛行生物の水中侵入：ON → 空から海へダイブ可能！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "個人テイム上限：9999体（実質無制限！好きなだけ集めよう）",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "サーバーテイム上限：15000体",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Border_v1.DU_Panel_Border_v1_C",
+                        "Props": {
+                            "Padding": [10, 10, 10, 10],
+                            "Color": [0.2, 0.5, 0.3, 0.8]
+                        },
+                        "UIItems": [
+                            {
+                                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_VerticalBox_v1.DU_Panel_VerticalBox_v1_C",
+                                "Props": { "Fill": 1 },
+                                "UIItems": [
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "【参考】T-Rex Lv150 のテイム時間",
+                                            "FontSize": 16,
+                                            "Color": [1, 1, 0, 1],
+                                            "Padding": [5, 5, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "　公式サーバー：約1時間半〜2時間",
+                                            "FontSize": 14,
+                                            "Padding": [10, 3, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "　当サーバー：約15〜20分！",
+                                            "FontSize": 14,
+                                            "Color": [0, 1, 0.5, 1],
+                                            "Padding": [10, 3, 5, 3]
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Misc/DU_Misc_Line_v1.DU_Misc_Line_v1_C",
+                        "Props": { "Padding": [2, 10, 2, 10] }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ ブリーディング（繁殖）━━",
+                            "FontSize": 20,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "孵化速度：15倍｜赤ちゃん成長：20倍",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "刷り込み間隔：10分の1に短縮｜交配待ち時間：10分の1に短縮",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "刷り込み効果：2倍 → 100%刷り込みが狙いやすい！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Border_v1.DU_Panel_Border_v1_C",
+                        "Props": {
+                            "Padding": [10, 10, 10, 10],
+                            "Color": [0.2, 0.5, 0.3, 0.8]
+                        },
+                        "UIItems": [
+                            {
+                                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_VerticalBox_v1.DU_Panel_VerticalBox_v1_C",
+                                "Props": { "Fill": 1 },
+                                "UIItems": [
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "【参考】T-Rex ブリーディング比較",
+                                            "FontSize": 16,
+                                            "Color": [1, 1, 0, 1],
+                                            "Padding": [5, 5, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "　卵の孵化：公式 約5時間 → 当サーバー 約20分",
+                                            "FontSize": 14,
+                                            "Padding": [10, 3, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "　赤ちゃん→成体：公式 約3日半 → 当サーバー 約4時間",
+                                            "FontSize": 14,
+                                            "Padding": [10, 3, 5, 3]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "　刷り込み100%：公式ではかなり困難 → 当サーバーなら十分達成可能！",
+                                            "FontSize": 14,
+                                            "Color": [0, 1, 0.5, 1],
+                                            "Padding": [10, 3, 5, 3]
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Category_v1.DU_Panel_Category_v1_C",
+                "Props": {
+                    "Title": "プレイヤー・便利設定",
+                    "Note": "快適プレイのための設定一覧",
+                    "Fill": 1
+                },
+                "UIItems": [
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ プレイヤー ━━",
+                            "FontSize": 20,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "空腹：減りにくい（0.5倍）→ ごはん探しに追われない！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "喉の渇き：減りにくい（0.5倍）→ 水筒を気にせず冒険！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "スタミナ消費：半分（0.5倍）→ どこまでも走れる！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "夜の長さ：通常（雰囲気そのまま）",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Misc/DU_Misc_Line_v1.DU_Misc_Line_v1_C",
+                        "Props": { "Padding": [2, 10, 2, 10] }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ 便利設定 ━━",
+                            "FontSize": 20,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "現在地表示：ON → マップで迷子にならない！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "三人称視点：ON｜クロスヘア：ON｜ダメージ数値：ON",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "建造物ピックアップ：設置後30秒以内 → 置き間違えても安心！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "無制限リスペック：ON → ステ振り直しいつでも自由！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "クライオポッド：冷蔵庫不要・サドル上使用可 → 超便利！",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "オートセーブ：10分ごと｜アイドルキック：なし（放置OK！）",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "難易度：5.0（野生最大Lv150 → 強い恐竜に出会える！）",
+                            "FontSize": 15,
+                            "Padding": [10, 5, 5, 5]
+                        }
+                    }
+                ]
+            },
+            {
+                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Category_v1.DU_Panel_Category_v1_C",
+                "Props": {
+                    "Title": "サーバースペック",
+                    "Note": "安定稼働のためのハードウェア構成",
+                    "Fill": 1
+                },
+                "UIItems": [
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "━━ サーバーマシン ━━",
+                            "FontSize": 20,
+                            "Justification": "Center",
+                            "Color": [1, 0.8, 0, 1],
+                            "Padding": [5, 10, 5, 5]
+                        }
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_Border_v1.DU_Panel_Border_v1_C",
+                        "Props": {
+                            "Padding": [10, 10, 10, 10],
+                            "Color": [0.1, 0.2, 0.4, 0.8]
+                        },
+                        "UIItems": [
+                            {
+                                "Widget": "/Ark-Nucleus/SharedContent/Widgets/Panels/DU_Panel_VerticalBox_v1.DU_Panel_VerticalBox_v1_C",
+                                "Props": { "Fill": 1 },
+                                "UIItems": [
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "CPU：Intel Core i7-12700",
+                                            "FontSize": 15,
+                                            "Padding": [5, 5, 5, 5]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "メモリ：128GB DDR5-4800",
+                                            "FontSize": 15,
+                                            "Padding": [5, 5, 5, 5]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "ストレージ：SSD 2TB + 4TB / HDD 8TB",
+                                            "FontSize": 15,
+                                            "Padding": [5, 5, 5, 5]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "回線：ぷらら光 100Mbps",
+                                            "FontSize": 15,
+                                            "Padding": [5, 5, 5, 5]
+                                        }
+                                    },
+                                    {
+                                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                                        "Props": {
+                                            "Text": "ルーター：YAMAHA RTX830",
+                                            "FontSize": 15,
+                                            "Padding": [5, 5, 5, 5]
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Widget": "/Ark-Nucleus/SharedContent/Widgets/Views/DU_View_SimpleText_v1.DU_View_SimpleText_v1_C",
+                        "Props": {
+                            "Text": "メモリ128GBでマルチマップも余裕の安定稼働！",
+                            "FontSize": 16,
+                            "Justification": "Center",
+                            "Color": [0, 1, 0.5, 1],
+                            "Padding": [5, 15, 5, 5]
+                        }
+                    }
+                ]
+            }
+        ]
+    }
 }
